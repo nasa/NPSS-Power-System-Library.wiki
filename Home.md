@@ -35,4 +35,7 @@ The library also contains simplified thermal management system (TMS) components 
 ## Electric Power Types
 --describe the electric power types, and how they affect the solver setup. Describe the power propagation logic once it is completed
 
+## Troubleshooting
+--describe common issues people have when building models, running models, and anything else we can think of.
+
 To continue reading, see [Items Within Library](Items-Within-Library).
